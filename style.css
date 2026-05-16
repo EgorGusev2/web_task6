@@ -315,3 +315,35 @@ tr:hover {
     background: #c82333;
     transform: scale(1.05);
 }
+
+/* Стиль для ссылки на админ-панель */
+.admin-link {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.admin-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.admin-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(244, 67, 54, 0.3);
+    text-decoration: none;
+    background: linear-gradient(135deg, #d32f2f 0%, #c62828 100%);
+}
+
+/* Альтернативный вариант - кнопка */
+.admin-btn {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}

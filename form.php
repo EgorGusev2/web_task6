@@ -13,6 +13,11 @@
 <div class="container">
     <h1>📝 Анкета разработчика</h1>
     
+    <!-- Ссылка на админ-панель -->
+    <div class="admin-link">
+        <a href="admin.php" class="admin-btn">👑 Админ-панель</a>
+    </div>
+    
     <?php if (!empty($messages)): ?>
         <?php foreach ($messages as $message): ?>
             <?php echo $message; ?>
